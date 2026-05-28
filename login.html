@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Learnify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    body { background: var(--light-bg); }
+    .auth-page { min-height: 100vh; }
+  </style>
+</head>
+<body>
+
+<!-- AUTH PAGE LAYOUT -->
+<div class="auth-page">
+
+  <!-- LEFT: VISUAL PANEL -->
+  <div class="auth-visual">
+    <div class="auth-visual-content">
+      <div class="auth-visual-emoji">🎓</div>
+      <h2>Start your learning journey today</h2>
+      <p>Join over 50,000 students already building in-demand skills on Learnify with world-class instructors.</p>
+      <div class="auth-stats">
+        <div class="auth-stat">
+          <div class="auth-stat-num">500+</div>
+          <div class="auth-stat-label">Courses</div>
+        </div>
+        <div class="auth-stat">
+          <div class="auth-stat-num">50k+</div>
+          <div class="auth-stat-label">Students</div>
+        </div>
+        <div class="auth-stat">
+          <div class="auth-stat-num">4.9★</div>
+          <div class="auth-stat-label">Avg Rating</div>
+        </div>
+      </div>
+
+      <!-- Floating Testimonial Card -->
+      <div style="margin-top:40px;background:rgba(255,255,255,0.1);border-radius:16px;padding:20px 24px;text-align:left;border:1px solid rgba(255,255,255,0.15);">
+        <p style="color:rgba(255,255,255,0.85);font-size:0.9rem;line-height:1.6;margin-bottom:14px">"Learnify helped me switch careers in 6 months. Best investment I've ever made!"</p>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f093fb,#f5576c);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:0.8rem">SK</div>
+          <div>
+            <div style="color:white;font-weight:600;font-size:0.85rem">Sneha Kulkarni</div>
+            <div style="color:rgba(255,255,255,0.55);font-size:0.75rem">UX Designer at Zomato</div>
+          </div>
+          <div style="margin-left:auto;color:#fbbf24;font-size:0.8rem">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: FORM PANEL -->
+  <div class="auth-form-section">
+    <div class="auth-form-wrap">
+
+      <div class="auth-header">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        <div class="nav-logo" style="margin-bottom:20px">
+          <div class="nav-logo-icon">🎓</div>
+          <span class="text-gradient" style="font-family:var(--font-display);font-size:1.4rem;font-weight:800">Learnify</span>
+        </div>
+        <h1>Welcome back!</h1>
+        <p>Sign in to continue your learning journey.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">Sign In</button>
+        <button class="auth-tab" data-tab="register">Create Account</button>
+      </div>
+
+      <!-- ===== LOGIN FORM ===== -->
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email Address</label>
+          <div class="input-wrapper">
+            <span class="input-icon">✉️</span>
+            <input class="form-input has-icon" type="email" id="loginEmail" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔒</span>
+            <input class="form-input has-icon" type="password" id="loginPassword" placeholder="Enter your password" required />
+            <button type="button" class="input-toggle">👁️</button>
+          </div>
+        </div>
+        <div class="form-footer">
+          <div class="form-check">
+            <input type="checkbox" id="rememberMe" />
+            <label for="rememberMe">Remember me</label>
+          </div>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary btn-auth">Sign In →</button>
+
+        <div class="auth-divider"><span>or continue with</span></div>
+
+        <div class="social-auth">
+          <button type="button" class="social-btn" onclick="showToast('Google sign-in coming soon!', 'default')">
+            <span>🔵</span> Google
+          </button>
+          <button type="button" class="social-btn" onclick="showToast('GitHub sign-in coming soon!', 'default')">
+            <span>⚫</span> GitHub
+          </button>
+        </div>
+
+        <p class="auth-switch">
+          Don't have an account? <a href="#" onclick="document.querySelectorAll('.auth-tab')[1].click();return false;">Create one free →</a>
+        </p>
+      </form>
+
+      <!-- ===== REGISTER FORM ===== -->
+      <form id="registerForm" class="hidden">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <div class="input-wrapper">
+              <span class="input-icon">👤</span>
+              <input class="form-input has-icon" type="text" placeholder="Priya" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <div class="input-wrapper">
+              <span class="input-icon">👤</span>
+              <input class="form-input has-icon" type="text" placeholder="Sharma" required />
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <div class="input-wrapper">
+            <span class="input-icon">✉️</span>
+            <input class="form-input has-icon" type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">I want to join as</label>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <label style="display:flex;align-items:center;gap:10px;padding:12px 16px;border:1.5px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);font-size:0.9rem;font-weight:500">
+              <input type="radio" name="role" value="student" checked style="accent-color:var(--primary)" /> 🎓 Student
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;padding:12px 16px;border:1.5px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:var(--transition);font-size:0.9rem;font-weight:500">
+              <input type="radio" name="role" value="instructor" style="accent-color:var(--primary)" /> 🧑‍🏫 Instructor
+            </label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔒</span>
+            <input class="form-input has-icon" type="password" id="registerPassword" placeholder="Create a strong password" required />
+            <button type="button" class="input-toggle">👁️</button>
+          </div>
+          <div class="password-strength">
+            <div class="strength-bar"></div>
+            <div class="strength-bar"></div>
+            <div class="strength-bar"></div>
+            <div class="strength-bar"></div>
+          </div>
+          <p class="strength-text"></p>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Confirm Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔒</span>
+            <input class="form-input has-icon" type="password" id="confirmPassword" placeholder="Repeat your password" required />
+            <button type="button" class="input-toggle">👁️</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <div class="form-check">
+            <input type="checkbox" id="agreeTerms" required />
+            <label for="agreeTerms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-auth">Create Account →</button>
+
+        <div class="auth-divider"><span>or sign up with</span></div>
+
+        <div class="social-auth">
+          <button type="button" class="social-btn" onclick="showToast('Google sign-up coming soon!', 'default')">
+            <span>🔵</span> Google
+          </button>
+          <button type="button" class="social-btn" onclick="showToast('GitHub sign-up coming soon!', 'default')">
+            <span>⚫</span> GitHub
+          </button>
+        </div>
+
+        <p class="auth-switch">
+          Already have an account? <a href="#" onclick="document.querySelectorAll('.auth-tab')[0].click();return false;">Sign in →</a>
+        </p>
+      </form>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="js/main.js"></script>
+<script>
+  // Style radio labels on selection
+  document.querySelectorAll('input[name="role"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      document.querySelectorAll('input[name="role"]').forEach(r => {
+        r.closest('label').style.borderColor = r.checked ? 'var(--primary)' : 'var(--border)';
+        r.closest('label').style.background = r.checked ? 'rgba(79,70,229,0.04)' : '';
+        r.closest('label').style.color = r.checked ? 'var(--primary)' : '';
+      });
+    });
+  });
+  // Set initial style
+  const defaultRadio = document.querySelector('input[name="role"]:checked');
+  if (defaultRadio) {
+    defaultRadio.closest('label').style.borderColor = 'var(--primary)';
+    defaultRadio.closest('label').style.background = 'rgba(79,70,229,0.04)';
+    defaultRadio.closest('label').style.color = 'var(--primary)';
+  }
+</script>
+</body>
+</html>

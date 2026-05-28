@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — Learnify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="progress-bar"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">🎓</div>
+      <span class="text-gradient">Learnify</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="courses.html" class="nav-link active">Courses</a></li>
+      <li><a href="index.html#instructors" class="nav-link">Instructors</a></li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#news" class="nav-link">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up Free</a>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="index.html#instructors">Instructors</a>
+  <a href="index.html#about">About</a>
+  <div class="mobile-nav-actions">
+    <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+    <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Courses</span>
+    </div>
+    <h1>Explore <span class="text-gradient">500+ Courses</span></h1>
+    <p>From beginner to advanced — find the perfect course to level up your skills and accelerate your career.</p>
+  </div>
+</div>
+
+<!-- COURSES SECTION -->
+<section class="section" style="padding-top:40px">
+  <div class="container">
+
+    <!-- Toolbar -->
+    <div class="courses-toolbar">
+      <div class="search-input-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search courses, topics, skills..." />
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="design">Design</button>
+        <button class="filter-btn" data-category="development">Development</button>
+        <button class="filter-btn" data-category="data">Data & AI</button>
+        <button class="filter-btn" data-category="marketing">Marketing</button>
+        <button class="filter-btn" data-category="business">Business</button>
+      </div>
+      <select class="sort-select">
+        <option value="popular">Most Popular</option>
+        <option value="newest">Newest</option>
+        <option value="rating">Highest Rated</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+      </select>
+      <span class="courses-results">12 courses found</span>
+    </div>
+
+    <!-- Courses Grid -->
+    <div class="courses-full-grid">
+
+      <!-- Design Courses -->
+      <div class="course-card fade-up" data-category="design">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+          <span class="course-emoji">🎨</span>
+          <span class="course-badge-tag">Bestseller</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">UI/UX Design</span>
+            <span class="course-rating"><span class="star">★</span>4.9 <span style="color:var(--light-gray)">(2.4k)</span></span>
+          </div>
+          <h3 class="course-title">Complete UI/UX Design Bootcamp 2024</h3>
+          <p class="course-desc">Master Figma, design systems, prototyping, and user research from scratch.</p>
+          <div class="course-info">
+            <span>📹 42 lessons</span>
+            <span>⏱ 18h 30m</span>
+            <span>👥 12,400</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,499<span class="original">₹4,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="design">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#f7971e,#ffd200)">
+          <span class="course-emoji">✏️</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Graphic Design</span>
+            <span class="course-rating"><span class="star">★</span>4.7 <span style="color:var(--light-gray)">(980)</span></span>
+          </div>
+          <h3 class="course-title">Adobe Illustrator & Photoshop Masterclass</h3>
+          <p class="course-desc">Professional graphic design with Adobe Creative Suite for print and digital media.</p>
+          <div class="course-info">
+            <span>📹 35 lessons</span>
+            <span>⏱ 14h 20m</span>
+            <span>👥 7,200</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,299<span class="original">₹3,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Development Courses -->
+      <div class="course-card fade-up" data-category="development">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#11998e,#38ef7d)">
+          <span class="course-emoji">💻</span>
+          <span class="course-badge-tag">New</span>
+          <span class="course-badge-level">Intermediate</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Web Dev</span>
+            <span class="course-rating"><span class="star">★</span>4.8 <span style="color:var(--light-gray)">(1.8k)</span></span>
+          </div>
+          <h3 class="course-title">Full-Stack React & Node.js Development</h3>
+          <p class="course-desc">Build and deploy modern full-stack web apps using React, Node.js, Express, and MongoDB.</p>
+          <div class="course-info">
+            <span>📹 68 lessons</span>
+            <span>⏱ 32h 15m</span>
+            <span>👥 9,800</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,999<span class="original">₹5,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="development">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+          <span class="course-emoji">📱</span>
+          <span class="course-badge-level">Intermediate</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Mobile Dev</span>
+            <span class="course-rating"><span class="star">★</span>4.6 <span style="color:var(--light-gray)">(1.1k)</span></span>
+          </div>
+          <h3 class="course-title">Flutter & Dart Mobile App Development</h3>
+          <p class="course-desc">Build beautiful cross-platform iOS and Android apps with Flutter from zero to hero.</p>
+          <div class="course-info">
+            <span>📹 54 lessons</span>
+            <span>⏱ 24h 10m</span>
+            <span>👥 6,500</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,799<span class="original">₹4,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="development">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#0f2027,#203a43,#2c5364)">
+          <span class="course-emoji">🐍</span>
+          <span class="course-badge-tag">Popular</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Python</span>
+            <span class="course-rating"><span class="star">★</span>4.9 <span style="color:var(--light-gray)">(4.2k)</span></span>
+          </div>
+          <h3 class="course-title">Python Programming: Zero to Hero</h3>
+          <p class="course-desc">Learn Python from scratch with real projects — automation, APIs, web scraping, and more.</p>
+          <div class="course-info">
+            <span>📹 80 lessons</span>
+            <span>⏱ 38h</span>
+            <span>👥 28,000</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹999<span class="original">₹2,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Data & AI Courses -->
+      <div class="course-card fade-up" data-category="data">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+          <span class="course-emoji">🤖</span>
+          <span class="course-badge-tag">Hot 🔥</span>
+          <span class="course-badge-level">Advanced</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">AI & ML</span>
+            <span class="course-rating"><span class="star">★</span>4.9 <span style="color:var(--light-gray)">(3.1k)</span></span>
+          </div>
+          <h3 class="course-title">Machine Learning & AI Masterclass</h3>
+          <p class="course-desc">Deep dive into Python, TensorFlow, neural networks and deploying AI in production.</p>
+          <div class="course-info">
+            <span>📹 55 lessons</span>
+            <span>⏱ 26h 45m</span>
+            <span>👥 15,200</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹2,499<span class="original">₹7,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="data">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#56ccf2,#2f80ed)">
+          <span class="course-emoji">📊</span>
+          <span class="course-badge-level">Intermediate</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Data Science</span>
+            <span class="course-rating"><span class="star">★</span>4.8 <span style="color:var(--light-gray)">(2.2k)</span></span>
+          </div>
+          <h3 class="course-title">Data Analysis with Python & Pandas</h3>
+          <p class="course-desc">Master data wrangling, visualization, and analysis using Python, Pandas, Matplotlib and Seaborn.</p>
+          <div class="course-info">
+            <span>📹 46 lessons</span>
+            <span>⏱ 21h</span>
+            <span>👥 11,400</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,699<span class="original">₹4,499</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marketing Courses -->
+      <div class="course-card fade-up" data-category="marketing">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#fc5c7d,#6a3093)">
+          <span class="course-emoji">📣</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Digital Marketing</span>
+            <span class="course-rating"><span class="star">★</span>4.7 <span style="color:var(--light-gray)">(1.6k)</span></span>
+          </div>
+          <h3 class="course-title">Digital Marketing Complete Course</h3>
+          <p class="course-desc">SEO, Google Ads, Social Media, Email Marketing, and Analytics — the full digital toolkit.</p>
+          <div class="course-info">
+            <span>📹 60 lessons</span>
+            <span>⏱ 28h</span>
+            <span>👥 8,300</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,399<span class="original">₹3,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="marketing">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#ff9a9e,#fecfef)">
+          <span class="course-emoji">📸</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Social Media</span>
+            <span class="course-rating"><span class="star">★</span>4.6 <span style="color:var(--light-gray)">(890)</span></span>
+          </div>
+          <h3 class="course-title">Instagram & Reels Content Strategy</h3>
+          <p class="course-desc">Build a powerful personal brand, grow your following and monetize with Instagram in 2024.</p>
+          <div class="course-info">
+            <span>📹 30 lessons</span>
+            <span>⏱ 12h</span>
+            <span>👥 5,100</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹799<span class="original">₹2,499</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Business Courses -->
+      <div class="course-card fade-up" data-category="business">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+          <span class="course-emoji">💼</span>
+          <span class="course-badge-level">Intermediate</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Entrepreneurship</span>
+            <span class="course-rating"><span class="star">★</span>4.8 <span style="color:var(--light-gray)">(1.3k)</span></span>
+          </div>
+          <h3 class="course-title">Startup Foundations: From Idea to Launch</h3>
+          <p class="course-desc">Validate your idea, build an MVP, find investors, and launch your first startup — step by step.</p>
+          <div class="course-info">
+            <span>📹 40 lessons</span>
+            <span>⏱ 18h</span>
+            <span>👥 4,900</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,899<span class="original">₹5,499</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="business">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">
+          <span class="course-emoji">📋</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Product Management</span>
+            <span class="course-rating"><span class="star">★</span>4.7 <span style="color:var(--light-gray)">(760)</span></span>
+          </div>
+          <h3 class="course-title">Product Management Fundamentals</h3>
+          <p class="course-desc">Learn agile, roadmapping, user stories, and how to work with engineers and designers as a PM.</p>
+          <div class="course-info">
+            <span>📹 36 lessons</span>
+            <span>⏱ 16h</span>
+            <span>👥 3,400</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹1,599<span class="original">₹4,299</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="business">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#fda085,#f6d365)">
+          <span class="course-emoji">💰</span>
+          <span class="course-badge-tag">New</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Finance</span>
+            <span class="course-rating"><span class="star">★</span>4.8 <span style="color:var(--light-gray)">(920)</span></span>
+          </div>
+          <h3 class="course-title">Personal Finance & Investment Basics</h3>
+          <p class="course-desc">Take control of your money — budgeting, mutual funds, SIPs, stocks, and financial planning.</p>
+          <div class="course-info">
+            <span>📹 28 lessons</span>
+            <span>⏱ 10h 30m</span>
+            <span>👥 6,700</span>
+          </div>
+          <div class="course-footer">
+            <div><span class="course-price">₹699<span class="original">₹1,999</span></span></div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Load More -->
+    <div class="load-more-wrap">
+      <button class="btn btn-outline btn-lg load-more-btn">Load More Courses</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-inner">
+      <h2>Can't find the right course?</h2>
+      <p>Tell us what you want to learn and our team will build a personalized learning path just for you.</p>
+      <div class="cta-actions">
+        <a href="login.html" class="btn btn-white btn-lg">Get Personalized Plan →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="color:white">
+          <div class="nav-logo-icon">🎓</div>
+          <span>Learnify</span>
+        </a>
+        <p>Empowering learners worldwide with expert-led courses and an interactive learning experience.</p>
+        <form class="footer-newsletter newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button type="button">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul class="footer-links">
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="#">Live Sessions</a></li>
+          <li><a href="#">Certificates</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Learnify. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">𝕏</a>
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">▶</a>
+        <a href="#" class="social-link">📷</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Enroll Modal -->
+<div class="modal-overlay" id="enrollModal">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <p class="enroll-course-title">Course</p>
+        <h2 class="enroll-price">₹1,499</h2>
+      </div>
+      <button class="modal-close">✕</button>
+    </div>
+    <h3 style="margin-bottom:16px;font-size:1rem;color:var(--gray)">This course includes:</h3>
+    <div class="enroll-includes">
+      <div class="enroll-item"><span class="check">✅</span> Lifetime access to all lessons</div>
+      <div class="enroll-item"><span class="check">✅</span> Downloadable resources & templates</div>
+      <div class="enroll-item"><span class="check">✅</span> Certificate of completion</div>
+      <div class="enroll-item"><span class="check">✅</span> 30-day money-back guarantee</div>
+      <div class="enroll-item"><span class="check">✅</span> Access on mobile, tablet & desktop</div>
+    </div>
+    <button class="btn btn-primary btn-lg enroll-confirm-btn" style="width:100%;justify-content:center;">
+      Enroll Now — Secure Checkout →
+    </button>
+    <p style="text-align:center;font-size:0.8rem;color:var(--light-gray);margin-top:12px">🔒 Secure payment · EMI available</p>
+  </div>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

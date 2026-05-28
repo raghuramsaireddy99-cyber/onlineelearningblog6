@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learnify — Online Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div class="progress-bar"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">🎓</div>
+      <span class="text-gradient">Learnify</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="courses.html" class="nav-link">Courses</a></li>
+      <li><a href="#instructors" class="nav-link">Instructors</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#news" class="nav-link">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up Free</a>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="#instructors">Instructors</a>
+  <a href="#about">About</a>
+  <a href="#news">Blog</a>
+  <div class="mobile-nav-actions">
+    <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+    <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge fade-up">
+        <span class="dot"></span>
+        Trusted by 50,000+ learners
+      </div>
+      <h1 class="hero-title fade-up">
+        <span>Master</span>
+        <span class="text-gradient"><span class="typing-text">Design</span></span>
+        <span>Online Today</span>
+      </h1>
+      <p class="hero-desc fade-up">Learnify is an interactive platform that makes learning engaging, accessible, and effective — with world-class instructors and real-world projects.</p>
+      <div class="hero-actions fade-up">
+        <a href="courses.html" class="btn btn-primary btn-lg">Explore Courses →</a>
+        <button class="btn btn-outline btn-lg" onclick="document.querySelector('.video-section').scrollIntoView({behavior:'smooth'})">
+          ▶ Watch Demo
+        </button>
+      </div>
+      <div class="hero-stats fade-up" data-stagger>
+        <div class="stat">
+          <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+          <div class="stat-label">Courses</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="50000" data-suffix="+">50k+</div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="98" data-suffix="%">98%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual fade-in">
+      <div class="hero-img-wrapper">
+        <div style="width:100%;height:420px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:8rem;border-radius:28px;">🧑‍💻</div>
+      </div>
+      <div class="hero-card hero-card-1">
+        <div class="hero-card-icon purple">📚</div>
+        <div class="hero-card-text">
+          <h4>500+ Courses</h4>
+          <p>Updated weekly</p>
+        </div>
+      </div>
+      <div class="hero-card hero-card-2">
+        <div class="hero-card-icon green">🏆</div>
+        <div class="hero-card-text">
+          <h4>Certificates</h4>
+          <p>Industry recognized</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUSTED ===== -->
+<section class="trusted">
+  <div class="container">
+    <p class="trusted-label">Trusted by teams at</p>
+    <div class="trusted-logos">
+      <span class="logo-item">Google</span>
+      <span class="logo-item">Netflix</span>
+      <span class="logo-item">Airbnb</span>
+      <span class="logo-item">Amazon</span>
+      <span class="logo-item">Meta</span>
+      <span class="logo-item">Spotify</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="section features" id="about">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge">Why Learnify</span>
+      <h2>Everything you need to <span class="text-gradient">grow your skills</span></h2>
+      <p>One platform with all the tools for modern, effective learning — from live classes to self-paced courses.</p>
+    </div>
+    <div class="features-grid" data-stagger>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">📹</div>
+        <h3>HD Video Lessons</h3>
+        <p>Crystal-clear HD video content with closed captions, playback speed control, and downloadable resources for offline study.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🧑‍🏫</div>
+        <h3>Expert Instructors</h3>
+        <p>Learn from industry professionals with real-world experience. Our instructors are vetted and rated by thousands of students.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">📜</div>
+        <h3>Verified Certificates</h3>
+        <p>Earn industry-recognized certificates upon completion. Share directly to LinkedIn to boost your professional profile.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">📆</div>
+        <h3>Flexible Scheduling</h3>
+        <p>Learn at your own pace or join live sessions. Our platform adapts to your schedule, timezone, and learning style.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">💬</div>
+        <h3>Live Q&A & Community</h3>
+        <p>Get answers from instructors and peers in real-time. Join cohort discussions and collaborative project spaces.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">📊</div>
+        <h3>Progress Tracking</h3>
+        <p>Detailed dashboards to visualize your learning journey. Set goals, track streaks, and celebrate milestones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== POPULAR COURSES ===== -->
+<section class="section courses-home">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge">Top Picks</span>
+      <h2>Most Popular <span class="text-gradient">Courses</span></h2>
+      <p>Explore our most-enrolled courses, handpicked by our education team and loved by thousands of students.</p>
+    </div>
+    <div class="courses-grid" data-stagger>
+
+      <div class="course-card fade-up" data-category="design">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+          <span class="course-emoji">🎨</span>
+          <span class="course-badge-tag">Bestseller</span>
+          <span class="course-badge-level">Beginner</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">UI/UX Design</span>
+            <span class="course-rating"><span class="star">★</span>4.9 <span style="color:var(--light-gray)">(2.4k)</span></span>
+          </div>
+          <h3 class="course-title">Complete UI/UX Design Bootcamp 2024</h3>
+          <p class="course-desc">Master Figma, design systems, and user research to build stunning products from scratch.</p>
+          <div class="course-info">
+            <span>📹 42 lessons</span>
+            <span>⏱ 18h 30m</span>
+            <span>👥 12,400 students</span>
+          </div>
+          <div class="course-footer">
+            <div>
+              <span class="course-price">₹1,499<span class="original">₹4,999</span></span>
+            </div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="development">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#11998e,#38ef7d)">
+          <span class="course-emoji">💻</span>
+          <span class="course-badge-tag">New</span>
+          <span class="course-badge-level">Intermediate</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Web Dev</span>
+            <span class="course-rating"><span class="star">★</span>4.8 <span style="color:var(--light-gray)">(1.8k)</span></span>
+          </div>
+          <h3 class="course-title">Full-Stack React & Node.js Development</h3>
+          <p class="course-desc">Build modern web apps with React, Node.js, Express, and MongoDB. Deploy to the cloud.</p>
+          <div class="course-info">
+            <span>📹 68 lessons</span>
+            <span>⏱ 32h 15m</span>
+            <span>👥 9,800 students</span>
+          </div>
+          <div class="course-footer">
+            <div>
+              <span class="course-price">₹1,999<span class="original">₹5,999</span></span>
+            </div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card fade-up" data-category="data">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+          <span class="course-emoji">🤖</span>
+          <span class="course-badge-tag">Hot 🔥</span>
+          <span class="course-badge-level">Advanced</span>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">AI & ML</span>
+            <span class="course-rating"><span class="star">★</span>4.9 <span style="color:var(--light-gray)">(3.1k)</span></span>
+          </div>
+          <h3 class="course-title">Machine Learning & AI Masterclass</h3>
+          <p class="course-desc">Deep dive into Python, TensorFlow, neural networks, and deploying real AI models in production.</p>
+          <div class="course-info">
+            <span>📹 55 lessons</span>
+            <span>⏱ 26h 45m</span>
+            <span>👥 15,200 students</span>
+          </div>
+          <div class="course-footer">
+            <div>
+              <span class="course-price">₹2,499<span class="original">₹7,999</span></span>
+            </div>
+            <button class="btn btn-primary btn-sm enroll-btn">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="courses.html" class="btn btn-outline btn-lg">View All Courses →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOR INSTRUCTORS / STUDENTS ===== -->
+<section class="section for-who">
+  <div class="container">
+    <div class="for-who-grid">
+      <div class="for-who-card instructor fade-up">
+        <div class="for-who-deco">🧑‍💼</div>
+        <span class="tag">For Instructors</span>
+        <h2>Start teaching today</h2>
+        <a href="login.html" class="btn btn-white">Create a Course →</a>
+      </div>
+      <div class="for-who-card student fade-up">
+        <div class="for-who-deco">🎓</div>
+        <span class="tag">For Students</span>
+        <h2>Join with an access code</h2>
+        <a href="login.html" class="btn btn-white">Enroll Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSTRUCTORS ===== -->
+<section class="section" id="instructors" style="background:var(--light-bg)">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge">Our Experts</span>
+      <h2>Learn from the <span class="text-gradient">Best Instructors</span></h2>
+      <p>Our instructors are industry leaders, seasoned practitioners, and passionate educators.</p>
+    </div>
+    <div class="instructors-grid" data-stagger>
+      <div class="instructor-card fade-up">
+        <div class="instructor-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">PK</div>
+        <h3>Priya Kapoor</h3>
+        <p class="instructor-specialty">UI/UX Design</p>
+        <div class="instructor-stats">
+          <div><strong>24</strong>Courses</div>
+          <div><strong>★ 4.9</strong>Rating</div>
+          <div><strong>14k</strong>Students</div>
+        </div>
+      </div>
+      <div class="instructor-card fade-up">
+        <div class="instructor-avatar" style="background:linear-gradient(135deg,#11998e,#38ef7d)">RS</div>
+        <h3>Rohan Sharma</h3>
+        <p class="instructor-specialty">Full-Stack Dev</p>
+        <div class="instructor-stats">
+          <div><strong>18</strong>Courses</div>
+          <div><strong>★ 4.8</strong>Rating</div>
+          <div><strong>22k</strong>Students</div>
+        </div>
+      </div>
+      <div class="instructor-card fade-up">
+        <div class="instructor-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">AM</div>
+        <h3>Arjun Mehta</h3>
+        <p class="instructor-specialty">AI & Data Science</p>
+        <div class="instructor-stats">
+          <div><strong>31</strong>Courses</div>
+          <div><strong>★ 4.9</strong>Rating</div>
+          <div><strong>38k</strong>Students</div>
+        </div>
+      </div>
+      <div class="instructor-card fade-up">
+        <div class="instructor-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">NJ</div>
+        <h3>Neha Joshi</h3>
+        <p class="instructor-specialty">Digital Marketing</p>
+        <div class="instructor-stats">
+          <div><strong>12</strong>Courses</div>
+          <div><strong>★ 4.7</strong>Rating</div>
+          <div><strong>9k</strong>Students</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO SECTION ===== -->
+<section class="section video-section">
+  <div class="container">
+    <div class="video-container">
+      <div class="video-content">
+        <span class="badge">Platform Tour</span>
+        <h2 style="color:white">A classroom built for the <span class="text-gradient">digital era</span></h2>
+        <p>Everything you do in a physical classroom — live Q&A, assessments, group projects — Learnify brings online, beautifully.</p>
+        <div class="video-features">
+          <div class="video-feature-item">
+            <div class="vf-icon">🎙️</div>
+            <div class="vf-text">
+              <h4>Live Interactive Sessions</h4>
+              <p>Real-time discussions with instructors and peers</p>
+            </div>
+          </div>
+          <div class="video-feature-item">
+            <div class="vf-icon">📝</div>
+            <div class="vf-text">
+              <h4>Instant Assessments</h4>
+              <p>Quizzes auto-graded with detailed feedback</p>
+            </div>
+          </div>
+          <div class="video-feature-item">
+            <div class="vf-icon">📈</div>
+            <div class="vf-text">
+              <h4>Real-time Gradebook</h4>
+              <p>Track every student's progress live</p>
+            </div>
+          </div>
+        </div>
+        <a href="courses.html" class="btn btn-primary btn-lg">Browse Courses</a>
+      </div>
+      <div class="video-player">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1e293b,#0f172a);display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:0.4;">🎬</div>
+        <button class="play-btn" aria-label="Play demo video">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge">Testimonials</span>
+      <h2>What our <span class="text-gradient">students say</span></h2>
+      <p>Over 100,000 positive reviews from learners around the world. Here's what a few of them have to say.</p>
+    </div>
+    <div class="testimonials-grid" data-stagger>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Learnify completely changed my career. I went from a complete beginner to landing a UX design role at a top startup — all within 8 months of enrolling.</p>
+        <div class="testimonial-author">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">SK</div>
+          <div>
+            <div class="t-name">Sneha Kulkarni</div>
+            <div class="t-role">UX Designer at Zomato</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">The quality of instruction here is genuinely world-class. The ML course by Arjun is the best I've taken anywhere — even beats university courses I've paid lakhs for.</p>
+        <div class="testimonial-author">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#11998e,#38ef7d)">VR</div>
+          <div>
+            <div class="t-name">Vikram Reddy</div>
+            <div class="t-role">Data Scientist at Flipkart</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">I love how the platform works on mobile. I completed the entire React bootcamp during my commute. The live Q&A sessions are an incredible bonus!</p>
+        <div class="testimonial-author">
+          <div class="t-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c)">MA</div>
+          <div>
+            <div class="t-name">Meera Agrawal</div>
+            <div class="t-role">Frontend Dev at Razorpay</div>
+          </div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-title">
+      <span class="badge">Latest News</span>
+      <h2>Resources & <span class="text-gradient">Insights</span></h2>
+      <p>Stay up to date with the latest trends in online education, technology, and career development.</p>
+    </div>
+    <div class="news-grid" data-stagger>
+      <div class="news-card fade-up">
+        <div class="news-thumb">📰</div>
+        <div class="news-body">
+          <span class="news-tag">EdTech</span>
+          <h3 class="news-title">How AI is Transforming Online Education in India</h3>
+          <p class="news-excerpt">Personalized learning paths and AI tutors are making quality education accessible to millions of students across India.</p>
+          <div class="news-footer">
+            <span>May 20, 2024</span>
+            <a href="#" class="news-read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+      <div class="news-card fade-up">
+        <div class="news-thumb">💡</div>
+        <div class="news-body">
+          <span class="news-tag">Career</span>
+          <h3 class="news-title">Top 10 Skills Employers are Hiring for in 2024</h3>
+          <p class="news-excerpt">From cloud computing to UX design, discover the skills companies are actively looking for and how to acquire them fast.</p>
+          <div class="news-footer">
+            <span>May 15, 2024</span>
+            <a href="#" class="news-read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+      <div class="news-card fade-up">
+        <div class="news-thumb">🌐</div>
+        <div class="news-body">
+          <span class="news-tag">Platform</span>
+          <h3 class="news-title">Learnify Launches New Mobile App with Offline Mode</h3>
+          <p class="news-excerpt">Our brand-new mobile app lets you download lessons and study completely offline — no internet required.</p>
+          <div class="news-footer">
+            <span>May 10, 2024</span>
+            <a href="#" class="news-read-more">Read more →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-inner">
+      <h2>Ready to start your learning journey?</h2>
+      <p>Join over 50,000 students already learning on Learnify. First 7 days free, no credit card required.</p>
+      <div class="cta-actions">
+        <a href="login.html" class="btn btn-white btn-lg">Get Started Free →</a>
+        <a href="courses.html" class="btn btn-lg" style="background:rgba(255,255,255,0.15);color:white;border:2px solid rgba(255,255,255,0.4);">Browse Courses</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="color:white;margin-bottom:0">
+          <div class="nav-logo-icon">🎓</div>
+          <span>Learnify</span>
+        </a>
+        <p>Empowering learners worldwide with expert-led courses and an interactive learning experience built for the modern world.</p>
+        <form class="footer-newsletter newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button type="button">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul class="footer-links">
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="#">Live Sessions</a></li>
+          <li><a href="#">Certificates</a></li>
+          <li><a href="#">Mobile App</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Learnify. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Twitter">𝕏</a>
+        <a href="#" class="social-link" title="LinkedIn">in</a>
+        <a href="#" class="social-link" title="YouTube">▶</a>
+        <a href="#" class="social-link" title="Instagram">📷</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== ENROLL MODAL ===== -->
+<div class="modal-overlay" id="enrollModal">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <p class="enroll-course-title">Course</p>
+        <h2 class="enroll-price">₹1,499</h2>
+      </div>
+      <button class="modal-close">✕</button>
+    </div>
+    <h3 style="margin-bottom:16px;font-size:1rem;color:var(--gray)">This course includes:</h3>
+    <div class="enroll-includes">
+      <div class="enroll-item"><span class="check">✅</span> Lifetime access to all lessons</div>
+      <div class="enroll-item"><span class="check">✅</span> Downloadable resources & templates</div>
+      <div class="enroll-item"><span class="check">✅</span> Certificate of completion</div>
+      <div class="enroll-item"><span class="check">✅</span> 30-day money-back guarantee</div>
+      <div class="enroll-item"><span class="check">✅</span> Access on mobile, tablet & desktop</div>
+    </div>
+    <button class="btn btn-primary btn-lg enroll-confirm-btn" style="width:100%;justify-content:center;">
+      Enroll Now — Secure Checkout →
+    </button>
+    <p style="text-align:center;font-size:0.8rem;color:var(--light-gray);margin-top:12px">🔒 Secure payment · EMI available</p>
+  </div>
+</div>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" title="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
